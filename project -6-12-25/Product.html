@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Plant Paradise</title>
+
+<link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet">
+<script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+<script src="https://kit.fontawesome.com/a2e0e9d6b6.js" crossorigin="anonymous"></script>
+
+</head>
+<body class="bg-green-50">
+
+
+
+<!-- ✅ NEW NAVBAR START -->
+<div class="navbar bg-green-700 text-white shadow-md px-6">
+
+    <!-- LEFT / LOGO -->
+    <div class="navbar-start">
+
+        <div class="flex items-center gap-2">
+
+            <i class="fa-solid fa-leaf text-xl"></i>
+
+            <a href="index.html" class="text-xl font-bold">Plant Paradise</a>
+        </div>
+
+        <!-- MOBILE MENU -->
+        <div class="dropdown ml-3">
+
+            <div tabindex="0" class="btn btn-ghost lg:hidden text-white">
+                <i class="fa-solid fa-bars text-xl"></i>
+            </div>
+
+            <ul tabindex="0"
+                class="menu menu-sm dropdown-content bg-white rounded-box mt-3 w-52 shadow text-black">
+
+                <li><a href="index.html">Home</a></li>
+                <li><a href="About.html">About</a></li>
+                <li><a href="Product.html">Product</a></li>
+                <li><a href="Service.html">Services</a></li>
+                <li><a href="Blog.html">Blog</a></li>
+                <li><a href="Contact.html">Contact</a></li>
+
+            </ul>
+
+        </div>
+    </div>
+
+
+
+    <!-- CENTER MENU -->
+    <div class="navbar-center hidden lg:flex">
+        <ul class="menu menu-horizontal px-1 font-medium">
+
+            <li><a href="index.html" class="hover:bg-green-600">Home</a></li>
+            <li><a href="About.html" class="hover:bg-green-600">About</a></li>
+            <li><a href="Product.html" class="hover:bg-green-600">Product</a></li>
+            <li><a href="Service.html" class="hover:bg-green-600">Services</a></li>
+            <li><a href="Blog.html" class="hover:bg-green-600">Blog</a></li>
+            <li><a href="Contact.html" class="hover:bg-green-600">Contact</a></li>
+
+        </ul>
+    </div>
+
+
+
+    <!-- RIGHT BUTTON -->
+    <div class="navbar-end">
+        <a class="btn bg-white text-green-700 hover:bg-gray-200">Order Now</a>
+    </div>
+
+</div>
+<!-- ✅ NAVBAR END -->
+
+
+<!-- =============================
+         PRODUCT GRID
+============================= -->
+<section class="py-10 px-6">
+
+    <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-6">
+
+
+        <!-- ========= PRODUCT 1 ========= -->
+        <div class="bg-white shadow rounded overflow-hidden hover:scale-105 transition">
+
+            <img src="https://cdn.pixabay.com/photo/2017/05/10/13/40/succulent-2309009_1280.jpg"
+                 class="w-full h-48 object-cover">
+
+            <div class="p-4">
+                <h3 class="text-xl font-bold">Succulent Plant</h3>
+                <p class="text-green-700 font-bold">৳ 250</p>
+                <p>Low maintenance and great for beginners.</p>
+                <p class="mt-2 text-sm">Care Level: <span class="text-green-600">Easy</span></p>
+            </div>
+        </div>
+
+
+
+        <!-- ========= PRODUCT 2 ========= -->
+        <div class="bg-white shadow rounded overflow-hidden hover:scale-105 transition">
+
+            <img src="https://cdn.pixabay.com/photo/2016/03/05/19/02/flower-1239425_1280.jpg"
+                 class="w-full h-48 object-cover">
+
+            <div class="p-4">
+                <h3 class="text-xl font-bold">Flowering Plant</h3>
+                <p class="text-green-700 font-bold">৳ 400</p>
+                <p>Beautiful flowering plant for decoration.</p>
+                <p class="mt-2 text-sm">Care Level: <span class="text-yellow-600">Medium</span></p>
+            </div>
+        </div>
+
+
+
+        <!-- ========= PRODUCT 3 ========= -->
+        <div class="bg-white shadow rounded overflow-hidden hover:scale-105 transition">
+
+            <img src="https://cdn.pixabay.com/photo/2017/08/07/14/02/plant-2603463_1280.jpg"
+                 class="w-full h-48 object-cover">
+
+            <div class="p-4">
+                <h3 class="text-xl font-bold">Indoor Fern</h3>
+                <p class="text-green-700 font-bold">৳ 300</p>
+                <p>Perfect indoor plant for clean air.</p>
+                <p class="mt-2 text-sm">Care Level: <span class="text-red-600">Hard</span></p>
+            </div>
+        </div>
+
+
+
+    </div>
+</section>
+
+
+
+
+
+
+
+
+
+
+
+
+
+<!-- ✅ FOOTER START -->
+<footer style="background:#1e7f3d; color:white; padding:30px 20px;">
+
+    <div style="display:flex; flex-wrap:wrap; gap:30px; justify-content:space-between;">
+
+        <!-- Company Info -->
+        <div>
+            <h3>Plant Paradise</h3>
+            <p>Grow your happiness with beautiful and healthy plants 🌿</p>
+        </div>
+
+        <!-- Quick Links -->
+        <div>
+            <h3>Quick Links</h3>
+            <p><a href="index.html" style="color:white;">Home</a></p>
+            <p><a href="about.html" style="color:white;">About Us</a></p>
+            <p><a href="product.html" style="color:white;">Products</a></p>
+            <p><a href="contact.html" style="color:white;">Contact</a></p>
+        </div>
+
+        <!-- Contact Info -->
+        <div>
+            <h3>Contact</h3>
+            <p>📞 +8801XXXXXXXX</p>
+            <p>📧 plantparadise@gmail.com</p>
+            <p>📍 Dhaka, Bangladesh</p>
+        </div>
+
+        <!-- Social Media -->
+        <div>
+            <h3>Follow Us</h3>
+            <p>
+                <i class="fa-brands fa-facebook"></i>
+                <i class="fa-brands fa-instagram"></i>
+                <i class="fa-brands fa-twitter"></i>
+            </p>
+        </div>
+
+    </div>
+
+</footer>
+
+<div style="background:#145a29; color:white; text-align:center; padding:10px;">
+    © 2025 Plant Paradise | All Rights Reserved
+</div>
+<!-- ✅ FOOTER END -->
+
+
+
+</body>
+</html>

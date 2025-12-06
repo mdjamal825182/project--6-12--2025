@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Plant Paradise</title>
+
+<link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet">
+<script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+<script src="https://kit.fontawesome.com/a2e0e9d6b6.js" crossorigin="anonymous"></script>
+
+</head>
+<body class="bg-green-50">
+
+
+
+<!-- ✅ NEW NAVBAR START -->
+<div class="navbar bg-green-700 text-white shadow-md px-6">
+
+    <!-- LEFT / LOGO -->
+    <div class="navbar-start">
+
+        <div class="flex items-center gap-2">
+
+            <i class="fa-solid fa-leaf text-xl"></i>
+
+            <a href="index.html" class="text-xl font-bold">Plant Paradise</a>
+        </div>
+
+        <!-- MOBILE MENU -->
+        <div class="dropdown ml-3">
+
+            <div tabindex="0" class="btn btn-ghost lg:hidden text-white">
+                <i class="fa-solid fa-bars text-xl"></i>
+            </div>
+
+            <ul tabindex="0"
+                class="menu menu-sm dropdown-content bg-white rounded-box mt-3 w-52 shadow text-black">
+
+                <li><a href="index.html">Home</a></li>
+                <li><a href="About.html">About</a></li>
+                <li><a href="Product.html">Product</a></li>
+                <li><a href="Service.html">Services</a></li>
+                <li><a href="Blog.html">Blog</a></li>
+                <li><a href="Contact.html">Contact</a></li>
+
+            </ul>
+
+        </div>
+    </div>
+
+
+
+    <!-- CENTER MENU -->
+    <div class="navbar-center hidden lg:flex">
+        <ul class="menu menu-horizontal px-1 font-medium">
+
+            <li><a href="index.html" class="hover:bg-green-600">Home</a></li>
+            <li><a href="About.html" class="hover:bg-green-600">About</a></li>
+            <li><a href="Product.html" class="hover:bg-green-600">Product</a></li>
+            <li><a href="Service.html" class="hover:bg-green-600">Services</a></li>
+            <li><a href="Blog.html" class="hover:bg-green-600">Blog</a></li>
+            <li><a href="Contact.html" class="hover:bg-green-600">Contact</a></li>
+
+        </ul>
+    </div>
+
+
+
+    <!-- RIGHT BUTTON -->
+    <div class="navbar-end">
+        <a class="btn bg-white text-green-700 hover:bg-gray-200">Order Now</a>
+    </div>
+
+</div>
+<!-- ✅ NAVBAR END -->
+
+<!-- ===========================
+         HERO / BANNER
+=========================== -->
+<section class="h-96 flex items-center justify-center">
+
+    <!-- Background Image Behind Text -->
+       <div class="text-center p-6 rounded bg-cover bg-center w-full h-full flex flex-col justify-center"
+         style="background-image:url('asset/Welcome Banner.jpg');">
+
+        <h1 class="text-4xl font-bold text-white">
+            Welcome to Plant Paradise 🌿
+        </h1>
+
+        <p class="text-lg mt-2 text-white">
+            Your One Stop Online Plant Store
+        </p>
+
+        <button class="mt-5 bg-green-60 text-white px-5 py-2 rounded hover:bg-green-60 transition">
+            Shop Now
+        </button>
+
+    </div>
+</section>
+
+
+
+
+<!-- ===========================
+      FEATURED CATEGORIES
+=========================== -->
+<section class="py-10 px-6">
+    <h2 class="text-3xl font-bold text-center mb-6">Featured Categories</h2>
+
+    <div class="grid grid-cols-2 md:grid-cols-4 gap-5">
+
+        <div class="bg-white p-4 rounded shadow hover:scale-105 transition  text-center">
+            <h3 class="text-green-700 font-bold">Indoor Plants</h3>
+        </div>
+
+        <div class="bg-white p-4 rounded shadow hover:scale-105 transition text-center">
+            <h3 class="text-green-700 font-bold">Outdoor Plants</h3>
+        </div>
+
+        <div class="bg-white p-4 rounded shadow hover:scale-105 transition text-center">
+            <h3 class="text-green-700 font-bold">Flowering Plants</h3>
+        </div>
+
+        <div class="bg-white p-4 rounded shadow hover:scale-105 transition text-center">
+            <h3 class="text-green-700 font-bold">Medicinal Plants</h3>
+        </div>
+
+    </div>
+</section>
+
+
+
+<!-- ===========================
+       SEASONAL SALE
+=========================== -->
+<section class="py-10 bg-yellow-100 text-center">
+    <h2 class="text-3xl font-bold text-green-800">Seasonal Sale 🌸</h2>
+    <p class="mt-2">Get up to 40% OFF on selected plants!</p>
+
+    <button class="mt-4 bg-green-600 text-white px-5 py-2 rounded hover:bg-green-700 transition">
+        View Sale
+    </button>
+</section>
+
+
+
+<!-- ===========================
+       ABOUT SHORT
+=========================== -->
+<section class="py-10 px-6">
+    <h2 class="text-right text-2xl font-bold mb-3">About Our Shop</h2>
+    <p class="text-right">
+        Plant Paradise provides fresh, healthy and beautiful plants for homes and offices.
+        We promote green living and eco-friendly gardening.
+    </p>
+</section>
+
+
+
+<!-- ===========================
+       CUSTOMER REVIEWS
+=========================== -->
+<section class="py-10 bg-green-50">
+    <h2 class="text-3xl font-bold text-center mb-5">Customer Reviews 🌿</h2>
+
+    <div class="overflow-x-auto whitespace-nowrap px-4">
+
+        <div class="inline-block bg-white shadow p-4 rounded mx-2 min-w-[220px]">
+            ⭐⭐⭐⭐⭐ <br>
+            "Great quality plants!"
+        </div>
+
+        <div class="inline-block bg-white shadow p-4 rounded mx-2 min-w-[220px]">
+            ⭐⭐⭐⭐⭐ <br>
+            "Very fast delivery!"
+        </div>
+
+        <div class="inline-block bg-white shadow p-4 rounded mx-2 min-w-[220px]">
+            ⭐⭐⭐⭐ <br>
+            "Best plant store ever!"
+        </div>
+
+    </div>
+</section>
+
+
+
+
+
+
+
+
+
+
+
+<!-- ✅ FOOTER START -->
+<footer style="background:#1e7f3d; color:white; padding:30px 20px;">
+
+    <div style="display:flex; flex-wrap:wrap; gap:30px; justify-content:space-between;">
+
+        <!-- Company Info -->
+        <div>
+            <h3>Plant Paradise</h3>
+            <p>Grow your happiness with beautiful and healthy plants 🌿</p>
+        </div>
+
+        <!-- Quick Links -->
+        <div>
+            <h3>Quick Links</h3>
+            <p><a href="index.html" style="color:white;">Home</a></p>
+            <p><a href="about.html" style="color:white;">About Us</a></p>
+            <p><a href="product.html" style="color:white;">Products</a></p>
+            <p><a href="contact.html" style="color:white;">Contact</a></p>
+        </div>
+
+        <!-- Contact Info -->
+        <div>
+            <h3>Contact</h3>
+            <p>📞 +8801XXXXXXXX</p>
+            <p>📧 plantparadise@gmail.com</p>
+            <p>📍 Dhaka, Bangladesh</p>
+        </div>
+
+        <!-- Social Media -->
+        <div>
+            <h3>Follow Us</h3>
+            <p>
+                <i class="fa-brands fa-facebook"></i>
+                <i class="fa-brands fa-instagram"></i>
+                <i class="fa-brands fa-twitter"></i>
+            </p>
+        </div>
+
+    </div>
+
+</footer>
+
+<div style="background:#145a29; color:white; text-align:center; padding:10px;">
+    © 2025 Plant Paradise | All Rights Reserved
+</div>
+<!-- ✅ FOOTER END -->
+
+
+
+</body>
+</html>
